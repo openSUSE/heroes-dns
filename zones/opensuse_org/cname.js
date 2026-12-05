@@ -21,7 +21,7 @@ CNAME_BULK("opensuse.org", {
       ],
   },
   "login2": {
-      "1h": [
+      "5m": [
           "cn",
           "cs",
           "de",
