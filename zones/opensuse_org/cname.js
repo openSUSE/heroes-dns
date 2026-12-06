@@ -23,7 +23,6 @@ CNAME_BULK("opensuse.org", {
   "login2": {
       "5m": [
           "elections",
-          "events",
           "tsp",
       ],
   },
@@ -65,6 +64,7 @@ CNAME_BULK("opensuse.org", {
           "en-test",
           "es",
           "etherpad",
+          "events",
           "factory-dashboard",
           "fate",
           "features",
