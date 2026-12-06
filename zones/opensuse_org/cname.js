@@ -20,12 +20,6 @@ CNAME_BULK("opensuse.org", {
           "tumbleweed",
       ],
   },
-  "login2": {
-      "5m": [
-          "elections",
-          "tsp",
-      ],
-  },
   "opensuse.github.io.": {
       "1h": [
           "kernel",
@@ -60,6 +54,7 @@ CNAME_BULK("opensuse.org", {
           "dimension",
           "doc",
           "el",
+          "elections",
           "en",
           "en-test",
           "es",
@@ -126,6 +121,7 @@ CNAME_BULK("opensuse.org", {
           "sv",
           "svn",
           "tr",
+          "tsp",
           "universe",
           "users",
           "webhook",
