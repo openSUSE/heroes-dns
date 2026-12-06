@@ -24,7 +24,6 @@ CNAME_BULK("opensuse.org", {
       "5m": [
           "elections",
           "events",
-          "hackweek",
           "tsp",
       ],
   },
@@ -74,6 +73,7 @@ CNAME_BULK("opensuse.org", {
           "fr",
           "gcc",
           "get",
+          "hackweek",
           "hellocf",
           "html5test",
           "hu",
