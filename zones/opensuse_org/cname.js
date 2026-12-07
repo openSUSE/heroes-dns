@@ -1,11 +1,4 @@
 CNAME_BULK("opensuse.org", {
-  "code": {
-      "1h": [ 
-          "ev",
-          "pages",
-          "releases",
-      ],
-  },
   "download": {
       "5m": [
           "codecs",
@@ -43,6 +36,7 @@ CNAME_BULK("opensuse.org", {
           "chat",
           "ci",
           "cn",
+          "code",
           "code-dev",
           "community",
           "connect",
@@ -59,6 +53,7 @@ CNAME_BULK("opensuse.org", {
           "en-test",
           "es",
           "etherpad",
+          "ev",
           "events",
           "factory-dashboard",
           "fate",
@@ -99,6 +94,7 @@ CNAME_BULK("opensuse.org", {
           "opi-proxy",
           "osc-collab",
           "osc-collab-test",
+          "pages",
           "paste",
           "paste-test",
           "people",
@@ -109,6 +105,7 @@ CNAME_BULK("opensuse.org", {
           "proxy",
           "pt",
           "quiz",
+          "releases",
           "rpmlint",
           "ru",
           "search",
