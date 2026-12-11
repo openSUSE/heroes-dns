@@ -202,6 +202,7 @@ CNAME_BULK("opensuse.org", {
           "gs-stats",
           "gs-stats-stage",
           "obs-analyze",
+          "obs-auth",
           "obs-debug",
           "obs-errbit-devel",
           "obs-grafana",
